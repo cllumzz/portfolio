@@ -397,6 +397,91 @@
     .badge-live     { background: rgba(48,209,88,0.12);  color: #30d158; }
     .badge-dev      { background: rgba(52,170,220,0.12); color: #34aadc; }
     .badge-complete { background: rgba(255,159,10,0.12); color: #ff9f0a; }
+    .badge-deploy   { background: rgba(255,140,0,0.12);  color: #ff8c00; }
+
+    /* ── FEATURED PROJECT CARD ── */
+    .featured-card-wrap {
+      margin-top: 16px;
+    }
+    .card-houbi {
+      background: #1a0f05;
+      border: 1px solid rgba(255,140,0,0.12);
+    }
+    .featured-card-inner {
+      padding: 40px 44px;
+      display: flex;
+      gap: 44px;
+      align-items: flex-start;
+    }
+    @media (max-width: 700px) {
+      .featured-card-inner { flex-direction: column; gap: 28px; padding: 32px 28px; }
+    }
+    .featured-icon-wrap {
+      flex-shrink: 0;
+      width: 100px;
+      height: 100px;
+      border-radius: 24px;
+      background: rgba(255,140,0,0.08);
+      border: 1px solid rgba(255,140,0,0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+    }
+    .featured-content { flex: 1; }
+    .featured-tag {
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,140,0,0.65);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .featured-name {
+      font-size: 28px;
+      font-weight: 700;
+      color: #f5f5f7;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .featured-oneliner {
+      font-size: 14px;
+      color: rgba(255,255,255,0.4);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .featured-summary {
+      font-size: 15px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.75;
+      margin-bottom: 24px;
+      max-width: 640px;
+    }
+    .featured-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin-bottom: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+    .featured-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .featured-meta-label {
+      font-size: 10px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .featured-meta-value {
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.65);
+    }
 
     /* ── IMPACT ── */
     #impact { background: var(--light); }
@@ -682,7 +767,7 @@
 <section id="products">
   <div class="container">
     <p class="section-eyebrow reveal">Products</p>
-    <h2 class="section-title reveal">Three products. One mission.</h2>
+    <h2 class="section-title reveal">What I build.</h2>
 
     <div class="products-grid">
 
@@ -744,6 +829,43 @@
       </div>
 
     </div>
+
+    <!-- Houbi Featured Project -->
+    <div class="featured-card-wrap reveal">
+      <div class="product-card card-houbi">
+        <div class="featured-card-inner">
+          <div class="featured-icon-wrap">🍖</div>
+          <div class="featured-content">
+            <p class="featured-tag">Real-World Business Automation</p>
+            <p class="featured-name">Houbi Shift Management System</p>
+            <p class="featured-oneliner">Spotted an operational problem at work. Built the solution. Got it deployed.</p>
+            <p class="featured-summary">
+              While working part-time at Yakiniku Houbi in Tenmabashi, Osaka, I noticed every scheduling cycle meant repeated messages, manual follow-ups, and administrative overhead for the manager. I designed and built a web-based shift management system from scratch — staff submissions, status tracking, schedule periods, staffing requirements, holiday settings, and an admin dashboard. The manager approved it the same day I showed it to him.
+            </p>
+            <div class="featured-meta">
+              <div class="featured-meta-item">
+                <span class="featured-meta-label">Business</span>
+                <span class="featured-meta-value">Yakiniku Houbi, Tenmabashi · Osaka</span>
+              </div>
+              <div class="featured-meta-item">
+                <span class="featured-meta-label">Active Users</span>
+                <span class="featured-meta-value">8 (1 manager + 7 staff)</span>
+              </div>
+              <div class="featured-meta-item">
+                <span class="featured-meta-label">Stack</span>
+                <span class="featured-meta-value">HTML · CSS · JavaScript · Vercel</span>
+              </div>
+              <div class="featured-meta-item">
+                <span class="featured-meta-label">Built With</span>
+                <span class="featured-meta-value">Claude Code</span>
+              </div>
+            </div>
+            <span class="product-badge badge-deploy">● Deploying July 2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
